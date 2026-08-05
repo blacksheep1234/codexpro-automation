@@ -1,0 +1,6 @@
+interface:
+  display_name: "ChatGPT Deep Research Browser"
+  short_description: "Run Deep Research through Oracle and DevSpace"
+  default_prompt: "$chatgpt-deep-research-browser C:\\project\\research-mission.md"
+policy:
+  allow_implicit_invocation: false
